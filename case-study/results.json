@@ -1,0 +1,86 @@
+{
+  "results": [
+    {
+      "scenario": "01-aurora-borealis",
+      "manifestId": "CHC-20260416054816-68FF0F",
+      "receiptId": "1470BDD25DED2159",
+      "outcome": "accepted"
+    },
+    {
+      "scenario": "02-pacific-crest",
+      "manifestId": "CHC-20260416054820-5A8EC1",
+      "receiptId": "FDB424C9128558D7",
+      "outcome": "accepted",
+      "warnings": [
+        {
+          "rule_id": "R-015",
+          "severity": "warning",
+          "field_path": "/containers",
+          "message": "Hazmat present: surface for harbormaster review",
+          "spec_ref": "\u00a76.1",
+          "rejection_code": null
+        }
+      ]
+    },
+    {
+      "scenario": "03-star-of-helios",
+      "manifestId": "CHC-20260416054824-048D88",
+      "receiptId": "B218185CEC3E4819",
+      "outcome": "accepted"
+    },
+    {
+      "scenario": "04-iron-brigade",
+      "manifestId": "CHC-20260416054828-8630F9",
+      "receiptId": "F05F4A23D3DA7CEA",
+      "outcome": "accepted"
+    },
+    {
+      "scenario": "05-silver-mariner",
+      "manifestId": "CHC-20260416054832-DA57A3",
+      "receiptId": "B2D68CC55E85C7F5",
+      "outcome": "accepted"
+    },
+    {
+      "scenario": "06-northern-lights",
+      "manifestId": "CHC-20260416054836-DFF36D",
+      "receiptId": "B3BF7A94EE290368",
+      "outcome": "accepted",
+      "warnings": [
+        {
+          "rule_id": "R-015",
+          "severity": "warning",
+          "field_path": "/containers",
+          "message": "Hazmat present: surface for harbormaster review",
+          "spec_ref": "\u00a76.1",
+          "rejection_code": null
+        }
+      ]
+    },
+    {
+      "scenario": "07-tempest",
+      "manifestId": "CHC-20260416054841-416860",
+      "outcome": "rejected_by_rules",
+      "ruleErrors": [
+        {
+          "rule_id": "R-016",
+          "severity": "reject",
+          "field_path": "/declaredValueTotal",
+          "message": "declaredValueTotal must equal rounded sum of containers (7913.39); got 7913.89",
+          "spec_ref": "\u00a77.1",
+          "rejection_code": "V-301"
+        }
+      ]
+    },
+    {
+      "scenario": "08-polaris",
+      "manifestId": "CHC-20260416054841-DDF900",
+      "outcome": "rejected_by_schema",
+      "schemaErrors": [
+        {
+          "field_path": "/vessel/vesselType",
+          "message": "'PASSENGER' is not one of ['CONTAINER', 'BULK', 'TANKER', 'RORO', 'GENERAL']"
+        }
+      ]
+    }
+  ]
+}
